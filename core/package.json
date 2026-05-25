@@ -26,14 +26,14 @@
     "ionicons": "^4.1.2"
   },
   "devDependencies": {
-    "@stencil/core": "^0.9.6",
+    "@stencil/core": "^4.43.4",
     "@stencil/dev-server": "latest",
     "@stencil/sass": "latest",
     "@stencil/utils": "latest",
     "@types/jest": "^22.2.3",
     "chai": "^4.1.2",
-    "chromedriver": "^2.38.3",
-    "jest": "^22.4.3",
+    "chromedriver": "^149.0.0",
+    "jest": "^30.4.2",
     "mocha": "^4.0.1",
     "np": "^2.17.0",
     "sass-lint": "^1.12.1",
