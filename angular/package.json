@@ -40,12 +40,12 @@
     "dist/"
   ],
   "dependencies": {
-    "@ionic/core": "4.0.0-alpha.7"
+    "@ionic/core": "4.0.3"
   },
   "devDependencies": {
     "@angular/common": "^6.0.0",
     "@angular/compiler": "^6.0.0",
-    "@angular/compiler-cli": "^6.0.0",
+    "@angular/compiler-cli": "^21.2.14",
     "@angular/core": "^6.0.0",
     "@angular/forms": "^6.0.0",
     "@angular/platform-browser": "^6.0.0",
@@ -55,7 +55,7 @@
     "execa": "^0.10.0",
     "fs-extra": "^5.0.0",
     "glob": "7.1.2",
-    "inquirer": "^5.2.0",
+    "inquirer": "^14.0.0",
     "listr": "^0.13.0",
     "rxjs": "^6.0.0",
     "semver": "^5.5.0",
